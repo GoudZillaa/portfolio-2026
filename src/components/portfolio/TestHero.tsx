@@ -101,8 +101,8 @@ const ImpactHero = () => {
                             className="text-lg md:text-xl text-muted-foreground font-mono max-w-xl mx-auto mb-12 bg-background p-4 rounded-xl border border-border/50"
 
                         >
-                            full-stack developer crafting <span className="text-foreground">scalable</span> frontends
-                            & <span className="text-cyber-lavender">robust</span> backends
+                            I build responsive websites, web applications, and practical digital tools
+                            for businesses and teams — from business websites to custom web tools.
                         </motion.p>
 
                         {/* CTA buttons */}
@@ -116,7 +116,7 @@ const ImpactHero = () => {
                                 href="#projects"
                                 className="px-8 py-4 rounded-lg bg-foreground text-background font-heading font-bold text-sm tracking-wide transition-all duration-300 hover:-translate-y-[2px] hover:shadow-lg inline-flex items-center gap-2"
                             >
-                                VIEW WORK
+                                Explore my work
                                 <span className="text-xs">↓</span>
                             </a>
                             <a
@@ -134,7 +134,7 @@ const ImpactHero = () => {
                                 className="px-8 py-4 rounded-lg border border-border font-heading font-bold text-sm tracking-wide transition-all duration-300 hover:-translate-y-[2px] hover:shadow-lg inline-flex items-center gap-2 text-foreground bg-background"
                             >
 
-                                CONTACT
+                                Discuss a project
                             </a>
                         </motion.div>
                     </div>
